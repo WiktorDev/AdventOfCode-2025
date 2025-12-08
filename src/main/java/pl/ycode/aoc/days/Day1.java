@@ -19,14 +19,12 @@ public class Day1 implements AocDay {
 
             for (int i = 1; i <= number; i++) {
                 if (direction == 'L') {
-                    dial = (dial - 1 + 100) % 100; // ruch w lewo
+                    dial = (dial - 1 + 100) % 100;
                 } else {
-                    dial = (dial + 1) % 100;       // ruch w prawo
+                    dial = (dial + 1) % 100;
                 }
 
-                if (dial == 0) {
-                    zeroCountPart2++; // każde wskazanie 0 w trakcie rotacji
-                }
+                if (dial == 0) zeroCountPart2++;
             }
 
             if (dial == 0) zeroNumbers++;
